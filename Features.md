@@ -8,7 +8,6 @@ Some features have auto-detection and are added automatically.
 * [bootconfig](feature-bootconfig)
 * [bootloader](feature-bootloader)
 * [btrfs](feature-btrfs)
-* [buildinfo](feature-buildinfo)
 * [cleanup](feature-cleanup)
 * [compress](feature-compress)
 * [depmod-image](feature-depmod-image)
