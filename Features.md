@@ -45,3 +45,4 @@ Some features have auto-detection and are added automatically.
 * [system-glibc](feature-system-glibc)
 * [ucode](feature-ucode)
 * [usb](feature-usb)
+* [zfs](feature-zfs)
