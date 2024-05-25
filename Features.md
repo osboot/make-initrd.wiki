@@ -5,6 +5,7 @@ Some features have auto-detection and are added automatically.
 
 * [add-modules](feature-add-modules)
 * [add-udev-rules](feature-add-udev-rules)
+* [bcache](feature-bcache)
 * [bootconfig](feature-bootconfig)
 * [btrfs](feature-btrfs)
 * [cleanup](feature-cleanup)
