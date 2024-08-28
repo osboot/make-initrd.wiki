@@ -154,4 +154,5 @@ Below is a list of guess modules.
 * [resume](guess-resume)
 * [root](guess-root)
 * [smart-card](guess-smart-card)
+* [touchscreen](guess-touchscreen)
 * [ucode](guess-ucode)
