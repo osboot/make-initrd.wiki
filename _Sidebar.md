@@ -7,7 +7,6 @@
   - [Device Specification](DeviceSpec)
   - [Initramfs Services](InitramfsServices)
   - [Uevent Details](UeventDetails)
-  - [Poll Details](PollDetails)
   - [9P as root filesystem](Root9p)
 - Image Generation
   - [Configuration](Configuration)
