@@ -12,7 +12,7 @@ Feature adds the ability to boot from LUKS partition.
 
   `pkcs11:<pkcs11-path>[:<luksdev>]` key for luks device on smart-card device
   - `keypath` is a path to key file to look for.
-  - `keydev` is a device on which key file resides (see [device spec](../../Documentation/DeviceSpec)).
+  - `keydev` is a device on which key file resides (see [device spec](DeviceSpec)).
   - If `luksdev` is given, the specified key will only be applied for that LUKS device.
     Possible values are the same as for keydev. Unless you have several LUKS devices,
     you don’t have to specify this parameter.
@@ -30,7 +30,7 @@ Feature adds the ability to boot from LUKS partition.
 - `luks-ignore` specifies which luks device should be ignored by initrd to decrypt.
 
 - `luks-dev` - the parameter allows you to specify a device if there are more
-  than one partitions in the luks system (see [device spec](../../Documentation/DeviceSpec)).
+  than one partitions in the luks system (see [device spec](DeviceSpec)).
 
 - `luks-crypttab=<1|0>` - do not check, if LUKS partition is in `/etc/crypttab`.
 
