@@ -14,6 +14,7 @@ Some features have auto-detection and are added automatically.
 * [devmapper](feature-devmapper)
 * [dialog](feature-dialog)
 * [fsck](feature-fsck)
+* [gpg](feature-gpg)
 * [gpu-drm](feature-gpu-drm)
 * [guestfs](feature-guestfs)
 * [iscsi-boot](feature-iscsi)
