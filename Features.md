@@ -31,7 +31,7 @@ Some features have auto-detection and are added automatically.
 * [modules-multiple-devices](feature-modules-multiple-devices)
 * [modules-network](feature-modules-network)
 * [modules-nfs](feature-modules-nfs)
-* [sbc](feature-modules-sbc)
+* [modules-sbc](feature-modules-sbc)
 * [modules-virtio](feature-modules-virtio)
 * [multipath](feature-multipath)
 * [network](feature-network)
