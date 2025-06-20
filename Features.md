@@ -40,6 +40,8 @@ Some features have auto-detection and are added automatically.
 * [plymouth](feature-plymouth)
 * [qemu](feature-qemu)
 * [rdshell](feature-rdshell)
+* [Compressed Initramfs](feature-runtime-compressed-fs)
+* [Runtime](feature-runtime)
 * [smart-card](feature-smart-card)
 * [sshfsroot](feature-sshfsroot)
 * [syslog](feature-syslog)
