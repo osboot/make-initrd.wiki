@@ -145,10 +145,10 @@ Below is a list of guess modules.
 
 * [bootconfig](guess-bootconfig)
 * [common](guess-common)
+* [device tree](guess-device-tree)
 * [device](guess-device)
 * [keyboard](guess-keyboard)
 * [lkrg](guess-lkrg)
-* [loaded-modules](guess-loaded-modules)
 * [net](guess-net)
 * [qemu](guess-qemu)
 * [rdshell](guess-rdshell)
