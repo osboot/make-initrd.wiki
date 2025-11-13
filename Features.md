@@ -16,6 +16,7 @@ Some features have auto-detection and are added automatically.
 * [fsck](feature-fsck)
 * [gpg](feature-gpg)
 * [gpu-drm](feature-gpu-drm)
+* [guess-nvme](feature-guess-nvme)
 * [guestfs](feature-guestfs)
 * [iscsi-boot](feature-iscsi)
 * [kickstart](feature-kickstart)
