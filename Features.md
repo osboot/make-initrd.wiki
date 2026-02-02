@@ -3,6 +3,7 @@
 A feature is a piece of functionality that can optionally be added to the image.
 Some features have auto-detection and are added automatically.
 
+* [ACPI Component Architecture (ACPICA)](feature-acpica)
 * [add-modules](feature-add-modules)
 * [add-udev-rules](feature-add-udev-rules)
 * [bcache](feature-bcache)
@@ -22,6 +23,7 @@ Some features have auto-detection and are added automatically.
 * [kickstart](feature-kickstart)
 * [lkrg](feature-lkrg)
 * [locales](feature-locales)
+* [luks-nuker](feature-luks-nuker)
 * [luks-unl0kr](feature-luks-unl0kr)
 * [luks](feature-luks)
 * [lvm](feature-lvm)

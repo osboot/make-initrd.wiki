@@ -143,6 +143,7 @@ $ make-initrd -D guess-modules /
 
 Below is a list of guess modules.
 
+* [acpica](guess-acpica)
 * [bootconfig](guess-bootconfig)
 * [common](guess-common)
 * [device tree](guess-device-tree)
