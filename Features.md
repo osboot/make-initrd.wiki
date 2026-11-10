@@ -50,6 +50,7 @@ Some features have auto-detection and are added automatically.
 * [Compressed Initramfs](feature-runtime-compressed-fs)
 * [Runtime](feature-runtime)
 * [scsi-mode](feature-scsi-mode)
+* [shutdown](feature-shutdown)
 * [smart-card](feature-smart-card)
 * [sshfsroot](feature-sshfsroot)
 * [sysfs-dma](feature-sysfs-dma)
